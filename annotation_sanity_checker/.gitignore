@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+# Annotation data and results stay local
+input/*
+output/*
+report/*
+!input/README.txt
+!output/README.txt
+!report/README.txt
+samples/*.xlsx
+~$*
